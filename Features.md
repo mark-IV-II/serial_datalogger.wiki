@@ -28,4 +28,14 @@
 * ### Supports different material UI themes
     * Check out <a href='https://material.io/resources/color/#!/?view.left=0&view.right=0'>Theme Editor</a> for custom themes
 
+#### Default theme applied
+
+![Default](https://user-images.githubusercontent.com/58716239/140868950-b121a30a-2ba2-45ac-9881-6bb466733035.png)
+
+#### Custom theme applied
+![Custom1](https://user-images.githubusercontent.com/58716239/205505993-00e030a3-f67c-421a-a21b-6fd684785143.png)
+
+![Custom2](https://user-images.githubusercontent.com/58716239/206872169-69f428f9-19c1-4afe-8176-8c1edc118fe5.png)
+
+
 _[Icons from Thoseicons.com under CC BY 3.0](https://thoseicons.com/freebies/)_
