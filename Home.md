@@ -19,10 +19,14 @@ Note: The drivers required for the device connected must be installed separately
 
 * After stopping the recorded log can be saved to any desired location. The application will initiate a **Save As** dialog box when stopped.
 
-For more details head to the features page linked below
+For more details head to the features page linked below. Check out the [Releases](https://github.com/mark-IV-II/serial_datalogger/releases) page to download the latest application binary/executable.
 
 ![Default](https://user-images.githubusercontent.com/58716239/140868950-b121a30a-2ba2-45ac-9881-6bb466733035.png)
 
-* ## [Features](https://github.com/mark-IV-II/serial_datalogger/wiki/Features)
-* ## [Module documentation](https://github.com/mark-IV-II/serial_datalogger/wiki/Module-Documentation)
-* ## [Binary and build from source]()
+
+* [Features](https://github.com/mark-IV-II/serial_datalogger/wiki/Features)
+* [Module documentation](https://github.com/mark-IV-II/serial_datalogger/wiki/Module-Documentation)
+* [Binary and build from source](https://github.com/mark-IV-II/serial_datalogger/wiki/Binary-and-build-from-source)
+* [Releases](https://github.com/mark-IV-II/serial_datalogger/releases)
+
+
