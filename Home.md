@@ -23,6 +23,6 @@ For more details head to the features page linked below
 
 ![Default](https://user-images.githubusercontent.com/58716239/140868950-b121a30a-2ba2-45ac-9881-6bb466733035.png)
 
-* ## [Features]()
-* ## [Module documentation]()
+* ## [Features](https://github.com/mark-IV-II/serial_datalogger/wiki/Features)
+* ## [Module documentation](https://github.com/mark-IV-II/serial_datalogger/wiki/Module-Documentation)
 * ## [Binary and build from source]()
